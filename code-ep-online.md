@@ -13,7 +13,7 @@ Cassuto, Yuval, and Amin Shokrollahi. "Online fountain codes with low overhead."
   * ```OnlineDecoder```
   * ```OnlineDecoderDegreeFinder```
   * ```OnlineDecoderFactory```
-### Use
+## Simulate
 To run a simulation, choose a proper runner, e.g. ```ppcode3.equalerrorprotection.OneTimeRunner```, as the Main class.
 
 Specify a config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```.
@@ -36,6 +36,7 @@ ppcode3.ep.onlinedecoder.logdegreeoutputsymbol=true
 ppcode3.ep.onlinedecoder.lognumberxor=true
 ppcode3.ep.onlinedecoder.lognumberdecodedinputsymbol=true
 ```
+## Analyze
 To analyze the simulation result, choose a proper log processor runner, e.g. ```ppcode3.logprocessor.TextLogProcessorRunner```, as the Main class.
 
 Specify a config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```.
