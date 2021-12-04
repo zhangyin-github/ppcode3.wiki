@@ -14,9 +14,11 @@ Cassuto, Yuval, and Amin Shokrollahi. "Online fountain codes with low overhead."
   * ```OnlineDecoderDegreeFinder```
   * ```OnlineDecoderFactory```
 ### Use
-Choose a proper runner, e.g. ```ppcode3.equalerrorprotection.OneTimeRunner```, as the Main class.
+To run a simulation, choose a proper runner, e.g. ```ppcode3.equalerrorprotection.OneTimeRunner```, as the Main class.
 
-Specify the following config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```
+Specify a config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```.
+
+The following config file if for ```ppcode3.equalerrorprotection.OneTimeRunner```.
 ```
 ppcode3.runner.sourcefilepath=x:/absolute/path/to/file/to/transfer.bin
 ppcode3.runner.workingpath=x:/absolute/path/to/a/target/directory/
@@ -34,3 +36,14 @@ ppcode3.ep.onlinedecoder.logdegreeoutputsymbol=true
 ppcode3.ep.onlinedecoder.lognumberxor=true
 ppcode3.ep.onlinedecoder.lognumberdecodedinputsymbol=true
 ```
+To analyze the simulation result, choose a proper log processor runner, e.g. ```ppcode3.logprocessor.TextLogProcessorRunner```, as the Main class.
+
+Specify a config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```.
+
+The following config file if for ```ppcode3.logprocessor.TextLogProcessorRunner```.
+```
+ppcode3.log.logprocessorrunner.workingpath=x:/absolute/path/to/a/target/directory/
+ppcode3.log.logprocessorfactory=ppcode3.logprocessor.equalerrorprotection.DefaultDecoderLogProcessorFactory
+ppcode3.log.logprocessorrunner.numberinputsymbol=1000
+```
+To understand how to choose a proper runner and log processor runner, please see [Runner](runner).
