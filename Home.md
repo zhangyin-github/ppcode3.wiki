@@ -1,2 +1,2 @@
-Welcome to the PPCode3 wiki!
+Welcome to the ppcode3 wiki!
 + [Asymptotic-Analysis](Asymptotic-Analysis)
