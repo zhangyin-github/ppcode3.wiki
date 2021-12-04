@@ -47,4 +47,5 @@ ppcode3.log.logprocessorrunner.workingpath=x:/absolute/path/to/a/target/director
 ppcode3.log.logprocessorfactory=ppcode3.logprocessor.equalerrorprotection.DefaultDecoderLogProcessorFactory
 ppcode3.log.logprocessorrunner.numberinputsymbol=1000
 ```
+## Additional Resource
 To understand how to choose a proper runner and log processor runner, please see [Runner](runner).
