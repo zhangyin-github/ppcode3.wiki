@@ -43,7 +43,7 @@ To analyze the simulation result, choose a proper log processor runner, e.g. ```
 
 Specify a config file via ```-Dcx.config.file=x:/absolute/path/to/config/file.config```.
 
-The following config file if for ```ppcode3.logprocessor.TextLogProcessorRunner```.
+The following config file is for ```ppcode3.logprocessor.TextLogProcessorRunner```.
 ```
 ppcode3.log.logprocessorrunner.workingpath=x:/absolute/path/to/a/target/directory/
 ppcode3.log.logprocessorfactory=ppcode3.logprocessor.equalerrorprotection.DefaultDecoderLogProcessorFactory
