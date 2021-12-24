@@ -1,3 +1,7 @@
-# Expanding Window
+# Expanding Window Code
 
-To be updated very soon.
+## Tag
+```Code``` ```UnequalErrorProtection``` ```ExpandingWindow```
+
+## Paper
+Vukobratovic, Dejan, et al. "Scalable video multicast using expanding window fountain codes." IEEE Transactions on Multimedia 11.6 (2009): 1094-1104.
